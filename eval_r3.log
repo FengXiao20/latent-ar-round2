@@ -1,0 +1,47 @@
+[ENV] 当前 torch 为 CPU-only 编译版。
+      如想启用 GPU 训练，请到 pytorch.org 重装 CUDA 版。
+
+/home/z/my-project/fengxiao_run/fengxiao/sp_jepa.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  return nn.TransformerEncoder(layer, num_layers=num_layers)
+[L4] Span library: 12093 spans (sampled)
+  [L4] encoded 512/12093
+  [L4] encoded 3072/12093
+  [L4] encoded 5632/12093
+  [L4] encoded 8192/12093
+  [L4] encoded 10752/12093
+  [encode] 512/73576
+  [encode] 5632/73576
+  [encode] 10752/73576
+  [encode] 15872/73576
+  [encode] 20992/73576
+  [encode] 26112/73576
+  [encode] 31232/73576
+  [encode] 36352/73576
+  [encode] 41472/73576
+  [encode] 46592/73576
+  [encode] 51712/73576
+  [encode] 56832/73576
+  [encode] 61952/73576
+  [encode] 67072/73576
+  [encode] 72192/73576
+  [encode] 512/6023
+  [encode] 5632/6023
+  [encode] 512/16913
+  [encode] 5632/16913
+  [encode] 10752/16913
+  [encode] 15872/16913
+/home/z/my-project/fengxiao_run/fengxiao/latent_ar.py:74: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.tr = nn.TransformerEncoder(layer, layers)
+[re-eval] ready V=16913 EffRank=77.8 (3s)
+[r3-eval val] {"n": 1000, "top1_str_acc": 0.151, "top5_str_acc": 0.215, "top1_idx_acc": 0.151, "cos_dist": 0.7145, "round2_trig_rate": 0.933} (6s)
+[r3-eval train_head] {"n": 1000, "top1_str_acc": 0.133, "top5_str_acc": 0.203, "top1_idx_acc": 0.133, "cos_dist": 0.6622, "round2_trig_rate": 0.969} (8s)
+Traceback (most recent call last):
+  File "/home/z/my-project/fengxiao_run/fengxiao/latent_ar_r3.py", line 289, in <module>
+    re_eval()
+  File "/home/z/my-project/fengxiao_run/fengxiao/latent_ar_r3.py", line 277, in re_eval
+    ro = rollout(model, E, uniq, tr_lat, starts)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/z/my-project/fengxiao_run/fengxiao/latent_ar_r3.py", line 247, in rollout
+    ctx = torch.cat([ctx[:, 1:, :], nxt], dim=1)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Tensors must have same number of dimensions: got 3 and 4

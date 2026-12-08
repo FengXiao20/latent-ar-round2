@@ -1,0 +1,124 @@
+[train_r3] 清理死锁残留锁
+[r3] docs=2367 val_docs=236 train_chars=147154 val_chars=12047
+[r3] spans tr=73576 va=6023（文档级切分，无跨集窗口）
+[ENV] 当前 torch 为 CPU-only 编译版。
+      如想启用 GPU 训练，请到 pytorch.org 重装 CUDA 版。
+
+/home/z/my-project/fengxiao_run/fengxiao/sp_jepa.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  return nn.TransformerEncoder(layer, num_layers=num_layers)
+[L4] Span library: 12093 spans (sampled)
+  [L4] encoded 512/12093
+  [L4] encoded 3072/12093
+  [L4] encoded 5632/12093
+  [L4] encoded 8192/12093
+  [L4] encoded 10752/12093
+  [encode] 512/73576
+  [encode] 5632/73576
+  [encode] 10752/73576
+  [encode] 15872/73576
+  [encode] 20992/73576
+  [encode] 26112/73576
+  [encode] 31232/73576
+  [encode] 36352/73576
+  [encode] 41472/73576
+  [encode] 46592/73576
+  [encode] 51712/73576
+  [encode] 56832/73576
+  [encode] 61952/73576
+  [encode] 67072/73576
+  [encode] 72192/73576
+  [encode] 512/6023
+  [encode] 5632/6023
+  [encode] 512/16913
+  [encode] 5632/16913
+  [encode] 10752/16913
+  [encode] 15872/16913
+[r3.1] E library V=16913 frozen, EffRank=77.8 idf_pow=0.0 (4s
+/home/z/my-project/fengxiao_run/fengxiao/latent_ar.py:74: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.tr = nn.TransformerEncoder(layer, layers)
+/home/z/my-project/fengxiao_run/fengxiao/latent_ar_r3.py:173: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  print(f"  step {step:4d} CE1={float(loss1):.4f} CE2={float(loss2):.4f} "
+  step  100 CE1=8.3009 CE2=8.4380 35s
+  step  200 CE1=8.4834 CE2=8.4052 62s
+  step  300 CE1=8.7449 CE2=7.9581 89s
+  step  400 CE1=7.9517 CE2=8.1786 117s
+  step  500 CE1=8.2877 CE2=7.9403 144s
+  step  600 CE1=8.5441 CE2=7.8914 173s
+  step  700 CE1=7.8100 CE2=8.1834 200s
+  step  800 CE1=7.7535 CE2=7.2692 227s
+  step  900 CE1=8.2985 CE2=7.9896 255s
+  step 1000 CE1=8.2903 CE2=8.8300 282s
+  step 1100 CE1=6.9197 CE2=7.4843 310s
+  step 1200 CE1=7.6235 CE2=7.0345 338s
+  step 1300 CE1=7.3371 CE2=6.9037 366s
+  step 1400 CE1=7.1186 CE2=7.2211 393s
+  step 1500 CE1=8.2407 CE2=8.0053 420s
+  step 1600 CE1=7.3936 CE2=7.0673 448s
+  step 1700 CE1=7.8311 CE2=8.1490 475s
+  step 1800 CE1=8.1757 CE2=7.1010 503s
+  step 1900 CE1=7.5338 CE2=7.5251 531s
+  step 2000 CE1=7.5744 CE2=7.1909 558s
+  step 2100 CE1=7.5804 CE2=8.1653 586s
+  step 2200 CE1=6.9678 CE2=5.7127 613s
+  step 2300 CE1=6.7067 CE2=7.0192 641s
+  step 2400 CE1=7.6623 CE2=7.3230 668s
+  step 2500 CE1=7.0843 CE2=6.6129 696s
+  step 2600 CE1=7.5784 CE2=8.5003 724s
+  step 2700 CE1=7.6857 CE2=8.2210 751s
+  step 2800 CE1=8.4177 CE2=7.4963 778s
+  step 2900 CE1=7.8572 CE2=6.8176 806s
+  step 3000 CE1=7.7168 CE2=9.0069 833s
+  step 3100 CE1=7.0188 CE2=7.6290 861s
+  step 3200 CE1=7.8370 CE2=8.2091 889s
+  step 3300 CE1=6.9965 CE2=7.2123 916s
+  step 3400 CE1=8.1225 CE2=7.9859 944s
+  step 3500 CE1=7.5682 CE2=7.7931 971s
+  step 3600 CE1=7.6445 CE2=7.0419 999s
+  step 3700 CE1=7.7651 CE2=7.7273 1026s
+  step 3800 CE1=7.4091 CE2=7.7193 1053s
+  step 3900 CE1=6.8585 CE2=7.5047 1081s
+  step 4000 CE1=6.9324 CE2=7.4143 1109s
+  step 4100 CE1=7.7119 CE2=6.4506 1136s
+  step 4200 CE1=8.2964 CE2=8.5079 1164s
+  step 4300 CE1=7.4350 CE2=7.8488 1191s
+  step 4400 CE1=7.1891 CE2=6.2776 1219s
+  step 4500 CE1=7.6882 CE2=8.2819 1247s
+  step 4600 CE1=7.2783 CE2=6.1921 1274s
+  step 4700 CE1=8.0735 CE2=7.3207 1302s
+  step 4800 CE1=7.1996 CE2=7.0081 1329s
+  step 4900 CE1=7.1894 CE2=6.0930 1357s
+  step 5000 CE1=7.2984 CE2=6.7100 1384s
+  step 5100 CE1=6.6961 CE2=6.4271 1412s
+  step 5200 CE1=6.9960 CE2=6.5956 1440s
+  step 5300 CE1=6.5476 CE2=5.5749 1467s
+  step 5400 CE1=7.6842 CE2=7.8000 1495s
+  step 5500 CE1=6.4535 CE2=6.2593 1523s
+  step 5600 CE1=7.3416 CE2=7.0211 1550s
+  step 5700 CE1=7.2873 CE2=7.1365 1578s
+  step 5800 CE1=7.8622 CE2=7.4520 1606s
+  step 5900 CE1=7.8755 CE2=8.2738 1633s
+  step 6000 CE1=7.4582 CE2=5.5399 1661s
+  step 6100 CE1=6.6442 CE2=7.1346 1688s
+  step 6200 CE1=7.0172 CE2=7.5176 1716s
+  step 6300 CE1=6.8010 CE2=5.2918 1743s
+  step 6400 CE1=7.1358 CE2=6.4066 1771s
+  step 6500 CE1=6.9953 CE2=7.0047 1799s
+  step 6600 CE1=7.5232 CE2=7.7439 1826s
+  step 6700 CE1=7.1276 CE2=7.1094 1854s
+  step 6800 CE1=6.2272 CE2=6.3737 1881s
+  step 6900 CE1=6.7904 CE2=5.9904 1909s
+  step 7000 CE1=7.0170 CE2=7.3942 1937s
+  step 7100 CE1=7.1090 CE2=7.3475 1965s
+  step 7200 CE1=6.5364 CE2=5.9656 1992s
+  step 7300 CE1=7.0448 CE2=6.5801 2020s
+  step 7400 CE1=7.5024 CE2=7.8956 2048s
+  step 7500 CE1=7.8634 CE2=8.5181 2075s
+  step 7600 CE1=6.9624 CE2=6.9366 2103s
+  step 7700 CE1=6.5610 CE2=6.7866 2130s
+  step 7800 CE1=6.9001 CE2=6.5562 2158s
+  step 7900 CE1=6.7916 CE2=7.0882 2186s
+  step 8000 CE1=7.4718 CE2=6.7654 2213s
+[r3-eval val] {"n": 1000, "top1_str_acc": 0.173, "top5_str_acc": 0.247, "top1_idx_acc": 0.173, "cos_dist": 0.67, "round2_trig_rate": 0.572} (2215s)
+[r3-eval train_head] {"n": 1000, "top1_str_acc": 0.185, "top5_str_acc": 0.329, "top1_idx_acc": 0.185, "cos_dist": 0.5956, "round2_trig_rate": 0.621} (2217s)
+[r3] saved /home/z/my-project/fengxiao_run/fengxiao/latent_ar_r32_train.json
