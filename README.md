@@ -1,5 +1,7 @@
 # LATENT-AR Round2 —— 双轮修订实验线（归档：128 维上判负）
 
+![JEPA](https://img.shields.io/badge/Tag-JEPA-blue) ![Latent-Space-Prediction](https://img.shields.io/badge/Tag-Latent--Space--Prediction-blueviolet) ![CPU--Training](https://img.shields.io/badge/Tag-CPU--Training-green) ![AI--Alignment](https://img.shields.io/badge/Tag-AI--Alignment-orange) ![Mixture--of--Vector--Experts](https://img.shields.io/badge/Tag-Mixture--of--Vector--Experts-red) ![Negative-Result](https://img.shields.io/badge/Tag-Negative--Result-grey)
+
 > 这是 LATENT-AR 的**实验支线存档**：Recurrent Depth（双轮修订）思路——共享块出
 > q1，ctx⊕q1 再进同一块出修订向量 q2，q1 置信度低才触发二轮。
 > 正路主线（q1-only，不含本支线）在 [latent-ar](https://github.com/FengXiao20/latent-ar)。
